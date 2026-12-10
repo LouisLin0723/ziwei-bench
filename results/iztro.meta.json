@@ -1,0 +1,18 @@
+{
+ "system": "iztro",
+ "version": "2.6.5",
+ "call": "astro.bySolar(date, timeIndex, gender, true, 'zh-TW')",
+ "config": {
+  "mutagens": {},
+  "brightness": {},
+  "yearDivide": "normal",
+  "horoscopeDivide": "normal",
+  "ageDivide": "normal",
+  "dayDivide": "forward",
+  "algorithm": "default",
+  "language": "zh-CN"
+ },
+ "tasks": 1200,
+ "errors": 0,
+ "stars": 27
+}

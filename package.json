@@ -5,11 +5,16 @@
   "type": "module",
   "description": "紫微斗數排盤工具對照評測：固定題庫、獨立參考引擎、確定性計分",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "gen": "node scripts/gen-tasks.mjs && node scripts/gen-reference.mjs",
     "check": "node scripts/gen-tasks.mjs --check && node scripts/gen-reference.mjs --check",
     "score": "node score.mjs"
+  },
+  "dependencies": {
+    "iztro": "2.6.5"
   }
 }

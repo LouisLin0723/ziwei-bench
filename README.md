@@ -105,7 +105,15 @@ node adapters/<系統名>.mjs [--tasks data/tasks.json] [--out results/<系統�
 - 轉接器只負責「把系統原本的輸出忠實轉成統一格式」：不要替系統改正答案、不要用參考引擎補欄位。系統有選項（例如閏月處理）時用它的預設值，並在轉接器檔頭註明。
 - 輸入時間怎麼交給系統（例如只能選時辰的系統，23 點要選「晚子」還是「子」），在轉接器檔頭寫明。
 
-目前的轉接器：`adapters/iztro.mjs`。另外預留給其他轉接器的檔名：`fatestar.mjs`、`ziweihome.mjs`、`bazichart.mjs`、`getchineseastrology.mjs`、`llm-notools.mjs`。
+目前的轉接器：`adapters/iztro.mjs`（另有 `--fix-leap false`、`--algorithm zhongzhou` 兩個選項，只供交叉核對，正式結果用 iztro 預設值）。另外預留給其他轉接器的檔名：`fatestar.mjs`、`ziweihome.mjs`、`bazichart.mjs`、`getchineseastrology.mjs`、`llm-notools.mjs`。
+
+## 目前結果
+
+| 系統 | 比較欄位 | 預設慣例整盤一致 | 最接近慣例 | 最接近慣例整盤一致 |
+|---|---|---|---|---|
+| iztro 2.6.5 | 39/39 | 81.1%（973/1200，95% CI 78.8–83.2%） | 閏月十五／十六分界、壬干左輔化科，其餘同預設 | 100.0%（1200/1200，95% CI 99.7–100.0%） |
+
+逐條判斷見 `NOTES-iztro.md`，完整報告見 `reports/iztro.md`。
 
 ## 計分規則（`score.mjs`）
 
