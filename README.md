@@ -1,5 +1,7 @@
 # ziwei-bench：紫微斗數排盤工具對照評測
 
+> 本評測由 [FateStar](https://www.fatestar.top) 製作，FateStar 也是受測系統之一。參考引擎獨立撰寫、沒有閱讀任何受測工具的原始碼；題庫、參考答案、各家原始輸出與計分程式全部在這裡，任何人都能重跑、挑錯。結果頁：[簡體](https://www.fatestar.top/ziwei-benchmark)｜[繁體](https://www.fatestar.top/zh-TW/ziwei-benchmark)｜[English](https://www.fatestar.top/ziwei-doushu/learn/benchmark)。English summary at the end.
+
 用固定題庫、固定參考答案和確定性計分，比較各家紫微斗數排盤工具（排盤網站、程式庫、MCP、無工具的大模型）的輸出。做法參考 Firecrawl DevDex 評測：題目與答案事先固定，計分不用模型當裁判，任何人都能重跑得到同樣數字。
 
 - 題庫：1,200 題，種子固定，可逐位元重產（`data/tasks.json`）
@@ -10,6 +12,7 @@
 ## 快速開始
 
 ```bash
+node scripts/fetch-hko.mjs        # 第一次使用：下載香港天文台對照表並校驗（公開倉庫不附原檔）
 npm test                      # 全部單元測試（曆法、引擎、題庫重產、參考答案、計分、正規化）
 npm run check                 # 確認 data/tasks.json 與 data/reference.json 可由程式重產
 node score.mjs results/iztro.json          # 對某系統計分，輸出 reports/iztro.json 與 reports/iztro.md
@@ -21,7 +24,8 @@ node score.mjs results/iztro.json          # 對某系統計分，輸出 reports
 
 | 路徑 | 用途 |
 |---|---|
-| `data/hko/` | 香港天文台公曆農曆對照表原檔（1901–2100）、`SOURCE.md`（網址與下載日期）、`SHA256SUMS` |
+| `data/hko/` | `SOURCE.md`（網址與下載日期）、`SHA256SUMS`；原檔用 `node scripts/fetch-hko.mjs` 下載（著作權屬香港天文台，倉庫不附） |
+| `raw/` | 各系統原始輸出（壓縮檔，一題一檔） |
 | `data/tasks.json` | 題庫 |
 | `data/reference.json` | 預設慣例組合下的參考答案（每題一行） |
 | `lib/calendar.mjs` | 解析 HKO 表；公曆→農曆、農曆→公曆 |
@@ -105,15 +109,21 @@ node adapters/<系統名>.mjs [--tasks data/tasks.json] [--out results/<系統�
 - 轉接器只負責「把系統原本的輸出忠實轉成統一格式」：不要替系統改正答案、不要用參考引擎補欄位。系統有選項（例如閏月處理）時用它的預設值，並在轉接器檔頭註明。
 - 輸入時間怎麼交給系統（例如只能選時辰的系統，23 點要選「晚子」還是「子」），在轉接器檔頭寫明。
 
-目前的轉接器：`adapters/iztro.mjs`（另有 `--fix-leap false`、`--algorithm zhongzhou` 兩個選項，只供交叉核對，正式結果用 iztro 預設值）。另外預留給其他轉接器的檔名：`fatestar.mjs`、`ziweihome.mjs`、`bazichart.mjs`、`getchineseastrology.mjs`、`llm-notools.mjs`。
+目前的轉接器：`adapters/iztro.mjs`（另有 `--fix-leap false`、`--algorithm zhongzhou` 兩個選項，只供交叉核對，正式結果用 iztro 預設值）。FateStar、ZiWeiHome、BaziChart、GetChineseAstrology 的轉換寫在 `adapters/systems.mjs`，抓取用 `scripts/run-mcp.mjs <系統>`；不接工具的大模型用 `scripts/run-llm.mjs`。原始輸出在 `raw/<系統>.tar.gz`。
 
 ## 目前結果
 
-| 系統 | 比較欄位 | 預設慣例整盤一致 | 最接近慣例 | 最接近慣例整盤一致 |
-|---|---|---|---|---|
-| iztro 2.6.5 | 39/39 | 81.1%（973/1200，95% CI 78.8–83.2%） | 閏月十五／十六分界、壬干左輔化科，其餘同預設 | 100.0%（1200/1200，95% CI 99.7–100.0%） |
+實跑日期 2026-12-10。「最接近慣例」是 576 種組合中整盤一致題數最多的一組；沒答的題目算錯。
 
-逐條判斷見 `NOTES-iztro.md`，完整報告見 `reports/iztro.md`。
+| 系統 | 比較欄位 | 有作答 | 預設慣例整盤一致 | 最接近慣例 | 最接近慣例整盤一致 | 無法以已知慣例解釋的題數 |
+|---|---|---|---|---|---|---|
+| FateStar（預設派別） | 39/39 | 1200/1200 | 72.3%（868/1200，95% CI 69.7–74.8%） | 閏月十五日以前當本月、十六以後當下月；晚子時日期加一天；戊干右弼化科；庚干 陽武同陰；壬干 梁紫左武；魁鉞A：甲戊庚丑未、辛午寅；火鈴A：依年支起子時順數 | 100.0%（1200/1200，95% CI 99.7–100.0%） | 0 |
+| iztro 2.6.5 | 39/39 | 1200/1200 | 81.1%（973/1200，95% CI 78.8–83.2%） | 閏月十五日以前當本月、十六以後當下月；晚子時日期加一天；戊干右弼化科；庚干 陽武陰同；壬干 梁紫左武；魁鉞A：甲戊庚丑未、辛午寅；火鈴A：依年支起子時順數 | 100.0%（1200/1200，95% CI 99.7–100.0%） | 0 |
+| ZiWeiHome（MCP） | 39/39 | 1200/1200 | 81.1%（973/1200，95% CI 78.8–83.2%） | 閏月十五日以前當本月、十六以後當下月；晚子時日期加一天；戊干右弼化科；庚干 陽武陰同；壬干 梁紫左武；魁鉞A：甲戊庚丑未、辛午寅；火鈴A：依年支起子時順數 | 100.0%（1200/1200，95% CI 99.7–100.0%） | 0 |
+| GetChineseAstrology（MCP） | 20/39 | 920/1200 | 69.8%（838/1200，95% CI 67.2–72.4%） | 閏月十五日以前當本月、十六以後當下月；晚子時日期加一天；戊干右弼化科；庚干 陽武陰同；壬干 梁紫府武；魁鉞A：甲戊庚丑未、辛午寅；火鈴A：依年支起子時順數 | 76.3%（915/1200，95% CI 73.8–78.6%） | 1 |
+| Qwen4-35B-A3B 不接工具（300 題抽樣） | 39/39 | 300/300 | 0.0%（0/300，95% CI 0.0–1.3%） | 閏月十五日以前當本月、十六以後當下月；晚子時日期加一天；戊干右弼化科；庚干 陽武陰同；壬干 梁紫左武；魁鉞A：甲戊庚丑未、辛午寅；火鈴A：依年支起子時順數 | 0.0%（0/300，95% CI 0.0–1.3%） | 300 |
+
+各系統怎麼取得輸出見 `NOTES-systems.md`；iztro 的逐條判斷見 `NOTES-iztro.md`，完整報告見 `reports/iztro.md`。
 
 ## 計分規則（`score.mjs`）
 
@@ -143,3 +153,21 @@ node adapters/<系統名>.mjs [--tasks data/tasks.json] [--out results/<系統�
 - 香港天文台表的已知日期（春節、閏月起點）與結構檢查（月長、閏月數、首尾相接）
 
 沒有找到附完整出生資料與全部 27 顆星位置、可公開查證的完整命例，所以測試裡沒有「整張命盤」的外部對照；整盤層級的對照靠上列逐條規則與起紫微全表。
+
+## 授權
+
+程式碼：MIT。題庫、參考答案、統一格式結果與計分報告：CC BY 4.0（引用請附出處）。raw/ 裡的原始輸出由各服務回傳，權利屬各服務，只為了讓結果可以驗證而附上。香港天文台對照表不附，請用 scripts/fetch-hko.mjs 下載。
+
+## English summary
+
+ziwei-bench compares Zi Wei Dou Shu (Purple Star Astrology) chart calculators against a fixed set of 1,200 birth moments (leap months, the Zi hour, month and year boundaries, distant years 1901–2100) and reference answers from an independently written engine that follows the star-placement verses of the classic *Zi Wei Dou Shu Quan Shu* and the Hong Kong Observatory's Gregorian–lunar tables. Scoring is deterministic (no model as judge). Where schools genuinely differ (leap months, the late Zi hour, Wu/Geng/Ren-year transformations, Tian Kui/Tian Yue, Huo/Ling), all 576 combinations are scored and each system is matched to the one it follows.
+
+| System | Answered | Full chart, default conventions | Full chart, closest conventions |
+|---|---|---|---|
+| FateStar | 1200/1200 | 72.3% | 100.0% |
+| iztro 2.6.5 | 1200/1200 | 81.1% | 100.0% |
+| ZiWeiHome | 1200/1200 | 81.1% | 100.0% |
+| GetChineseAstrology | 920/1200 | 69.8% | 76.3% |
+| Qwen4-35B-A3B 不接工具 | 300/300 | 0.0% | 0.0% |
+
+Built by FateStar, which is also one of the systems tested. Code: MIT. Tasks, reference answers, normalized results and reports: CC BY 4.0. Raw outputs in raw/ were returned by each public service and are included only so the results can be verified.
