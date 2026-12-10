@@ -1,0 +1,208 @@
+{
+  "version": "1",
+  "calendar": {
+    "name": "香港天文台《公历与农历日期对照表》（1901–2100）",
+    "nameEn": "Hong Kong Observatory, Gregorian–Lunar Calendar Conversion Table (1901–2100)",
+    "url": "https://www.hko.gov.hk/tc/gts/time/conversion.htm",
+    "retrieved": "2026-12-10"
+  },
+  "systems": {
+    "fatestar": {
+      "name": "FateStar",
+      "kind": "mcp",
+      "access": "MCP / REST",
+      "url": "https://www.fatestar.top/connect-ai",
+      "note": {
+        "zh": "测的是预设排法（三合派）；它可切换 7 种派别预设（含「全书」），其他预设本评测没有测。",
+        "en": "The default settings (San He school) were tested; it can switch among seven school presets (including a Quan Shu preset), and the other presets were not tested."
+      }
+    },
+    "iztro": {
+      "name": "iztro",
+      "kind": "library",
+      "access": "npm",
+      "url": "https://github.com/SylarLong/iztro",
+      "note": null
+    },
+    "ziweihome": {
+      "name": "ZiWeiHome",
+      "kind": "mcp",
+      "access": "MCP",
+      "url": "https://ziweihome.com",
+      "note": null
+    },
+    "bazichart": {
+      "name": "BaziChart",
+      "kind": "mcp",
+      "access": "MCP",
+      "url": "https://bazichart.ai",
+      "note": {
+        "zh": "经度填 120（北京时间标准经线）、时区 Asia/Shanghai；它的接口没有提供时辰栏位。",
+        "en": "Longitude set to 120 (the Beijing-time meridian) with time zone Asia/Shanghai; its interface does not return the hour branch."
+      }
+    },
+    "getchineseastrology": {
+      "name": "GetChineseAstrology",
+      "kind": "mcp",
+      "access": "MCP",
+      "url": "https://getchineseastrology.com",
+      "note": {
+        "zh": "接口只提供农历、命宫、身宫、五行局、14 主星与主星上的四化，所以只比这些栏位；四化只比化禄、化权（化科、化忌可能落在辅星，它不显示）。它的接口只接受约 1905 年 2 月到 2026 年底的日期，范围外的 280 题回传参数错误，照规则算没答。",
+        "en": "Its interface returns only the lunar date, Life and Body Palaces, Five Elements class, the 14 major stars and transformations on major stars, so only those fields are scored; of the transformations only Hua Lu and Hua Quan are scored (Hua Ke and Hua Ji can fall on minor stars, which it does not show). Its interface accepts dates only from about February 1905 to the end of 2026; the 280 tasks outside that range returned a parameter error and count as unanswered under the rules."
+      }
+    },
+    "llm-notools-qwen": {
+      "name": "Qwen",
+      "kind": "llm",
+      "access": "LLM",
+      "url": null,
+      "note": {
+        "zh": "Qwen4-35B-A3B 开源权重模型，本地执行，不接任何工具、不联网，温度 0，关闭推理模式直接作答（开启推理时，试跑在 30,000 token 内没有完成作答），从题库每 4 题抽 1 题，共 300 题。",
+        "en": "Qwen4-35B-A3B open-weight model run locally with no tools and no internet, temperature 0, reasoning mode off (with reasoning on, a trial run did not finish an answer within 30,000 tokens), one task sampled from every four, 300 tasks in all."
+      },
+      "sampleEvery": 4
+    }
+  },
+  "dimensions": {
+    "leap": {
+      "zh": "闰月",
+      "en": "Leap month",
+      "options": {
+        "next": {
+          "zh": "闰月当下月",
+          "en": "Counted as the next month",
+          "source": "《紫微斗数全书》〈安命身例〉；王栽珊、陆斌兆等（中华百科〈紫微斗数闰月起局迷思〉整理）"
+        },
+        "same": {
+          "zh": "闰月当本月",
+          "en": "Counted as the same month",
+          "source": "了无居士、慧耕、张耀文、钟义明（同上整理）"
+        },
+        "split15": {
+          "zh": "十五日以前当本月、十六以后当下月",
+          "en": "Days 1–15 as the same month, 16 onward as the next",
+          "source": "蔡明宏、许铨仁、王亭之等；该文称四化钦天门与三合中州派多用此法（同上整理）"
+        }
+      }
+    },
+    "lateZi": {
+      "zh": "晚子时（23:00–23:59）",
+      "en": "Late Zi hour (23:00–23:59)",
+      "options": {
+        "nextDay": {
+          "zh": "日期加一天",
+          "en": "Counts as the next day",
+          "source": "维基百科〈紫微斗数〉称为主流；子初换日"
+        },
+        "sameDay": {
+          "zh": "日期不变",
+          "en": "Stays on the same day",
+          "source": "维基百科〈紫微斗数〉"
+        }
+      }
+    },
+    "sihuaWu": {
+      "zh": "戊年化科",
+      "en": "Wu-year Hua Ke",
+      "options": {
+        "右弼": {
+          "zh": "右弼化科",
+          "en": "You Bi",
+          "source": "《紫微斗数全书》「戊贪月弼机」"
+        },
+        "太阳": {
+          "zh": "太阳化科",
+          "en": "Tai Yang",
+          "source": "中州派（中华民国紫微斗数协会〈戊、庚和壬干的四化〉整理）"
+        }
+      }
+    },
+    "sihuaGeng": {
+      "zh": "庚年化科、化忌",
+      "en": "Geng-year Hua Ke and Hua Ji",
+      "options": {
+        "陰同": {
+          "zh": "阳武阴同（太阴科、天同忌）",
+          "en": "Tai Yin Ke, Tian Tong Ji",
+          "source": "《紫微斗数全书》「庚日武阴同」（维基文库本、古文岛本）"
+        },
+        "同陰": {
+          "zh": "阳武同阴（天同科、太阴忌）",
+          "en": "Tian Tong Ke, Tai Yin Ji",
+          "source": "坊间所称全书／闽派传本（同上协会整理），与现存全书公开文本不同"
+        },
+        "府同": {
+          "zh": "阳武府同（天府科、天同忌）",
+          "en": "Tian Fu Ke, Tian Tong Ji",
+          "source": "中州派（风水文集〈庚干四化论〉、同上协会整理）"
+        },
+        "同相": {
+          "zh": "阳武同相（天同科、天相忌）",
+          "en": "Tian Tong Ke, Tian Xiang Ji",
+          "source": "北派（同上协会整理）"
+        }
+      }
+    },
+    "sihuaRen": {
+      "zh": "壬年化科",
+      "en": "Ren-year Hua Ke",
+      "options": {
+        "天府": {
+          "zh": "梁紫府武（天府化科）",
+          "en": "Tian Fu",
+          "source": "《紫微斗数全书》「壬梁紫府武」"
+        },
+        "左輔": {
+          "zh": "梁紫左武（左辅化科）",
+          "en": "Zuo Fu",
+          "source": "《紫微斗数全集》、北派（同上协会整理）"
+        }
+      }
+    },
+    "kuiyue": {
+      "zh": "天魁天钺",
+      "en": "Tian Kui and Tian Yue",
+      "options": {
+        "A": {
+          "zh": "辛年魁午钺寅，庚年同甲戊（丑未）",
+          "en": "Xin: Kui Wu, Yue Yin; Geng same as Jia and Wu (Chou, Wei)",
+          "source": "《紫微斗数全书》「甲戊庚牛羊…六辛逢虎马」（辛取通行的魁午钺寅）"
+        },
+        "B": {
+          "zh": "庚、辛年皆魁午钺寅",
+          "en": "Geng and Xin: Kui Wu, Yue Yin",
+          "source": "八字书另一歌诀「庚辛逢虎马」（易百查〈天乙贵人〉）"
+        },
+        "C": {
+          "zh": "辛年魁寅钺午",
+          "en": "Xin: Kui Yin, Yue Wu",
+          "source": "《紫微斗数全书》「六辛逢虎马」依字面次序"
+        }
+      }
+    },
+    "huoling": {
+      "zh": "火星铃星",
+      "en": "Huo Xing and Ling Xing",
+      "options": {
+        "A": {
+          "zh": "依年支定起点，顺数至生时",
+          "en": "Start point by year branch, count forward to the birth hour",
+          "source": "《紫微斗数全书》〈安火铃二星诀〉，通行注解顺数"
+        },
+        "B": {
+          "zh": "订正表（部分逆数）",
+          "en": "Revised table (some counted backward)",
+          "source": "国际易经网〈斗数安火铃诀探讨〉"
+        }
+      }
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-10",
+      "zh": "第 1 版：1,200 题，5 套排盘工具与 1 个不接工具的大模型。",
+      "en": "Version 1: 1,200 tasks, five charting tools and one language model without tools."
+    }
+  ],
+  "repo": null
+}

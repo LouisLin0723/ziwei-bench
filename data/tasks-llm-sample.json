@@ -1,0 +1,3668 @@
+{
+ "name": "ziwei-bench 紫微斗數排盤工具對照評測 題庫（大模型對照組抽樣：每 4 題抽 1）",
+ "version": 1,
+ "seed": "ziwei-bench/v1",
+ "generator": "scripts/gen-tasks.mjs",
+ "timeBasis": "輸入為北京時間（UTC+8）鐘錶時間；不做真太陽時、不做夏令時（日光節約時間）校正。",
+ "calendarSource": "香港天文台公曆與農曆日期對照表（見 data/hko/SOURCE.md）",
+ "counts": {
+  "general": 100,
+  "leap": 50,
+  "zi": 50,
+  "boundary": 50,
+  "far": 50
+ },
+ "total": 300,
+ "tasks": [
+  {
+   "id": "GEN-0001",
+   "stratum": "general",
+   "input": {
+    "date": "1944-06-11",
+    "time": "16:53",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0005",
+   "stratum": "general",
+   "input": {
+    "date": "1961-11-01",
+    "time": "08:51",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0009",
+   "stratum": "general",
+   "input": {
+    "date": "1933-10-31",
+    "time": "17:29",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0013",
+   "stratum": "general",
+   "input": {
+    "date": "1936-06-27",
+    "time": "13:29",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0017",
+   "stratum": "general",
+   "input": {
+    "date": "1985-05-03",
+    "time": "12:01",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0021",
+   "stratum": "general",
+   "input": {
+    "date": "1944-06-03",
+    "time": "08:34",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0025",
+   "stratum": "general",
+   "input": {
+    "date": "2003-04-15",
+    "time": "10:14",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0029",
+   "stratum": "general",
+   "input": {
+    "date": "1988-10-29",
+    "time": "12:14",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0033",
+   "stratum": "general",
+   "input": {
+    "date": "2029-04-06",
+    "time": "19:48",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0037",
+   "stratum": "general",
+   "input": {
+    "date": "1933-05-26",
+    "time": "14:15",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0041",
+   "stratum": "general",
+   "input": {
+    "date": "1984-12-07",
+    "time": "13:42",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0045",
+   "stratum": "general",
+   "input": {
+    "date": "1986-07-21",
+    "time": "22:12",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0049",
+   "stratum": "general",
+   "input": {
+    "date": "1939-11-24",
+    "time": "16:34",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0053",
+   "stratum": "general",
+   "input": {
+    "date": "1994-09-01",
+    "time": "19:48",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0057",
+   "stratum": "general",
+   "input": {
+    "date": "1939-04-22",
+    "time": "01:54",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0061",
+   "stratum": "general",
+   "input": {
+    "date": "1991-11-11",
+    "time": "16:50",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0065",
+   "stratum": "general",
+   "input": {
+    "date": "2011-07-02",
+    "time": "20:18",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0069",
+   "stratum": "general",
+   "input": {
+    "date": "2030-11-15",
+    "time": "12:37",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0073",
+   "stratum": "general",
+   "input": {
+    "date": "1941-05-29",
+    "time": "22:28",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0077",
+   "stratum": "general",
+   "input": {
+    "date": "1997-12-18",
+    "time": "02:23",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0081",
+   "stratum": "general",
+   "input": {
+    "date": "1967-07-27",
+    "time": "06:49",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0085",
+   "stratum": "general",
+   "input": {
+    "date": "2005-04-18",
+    "time": "02:12",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0089",
+   "stratum": "general",
+   "input": {
+    "date": "1967-10-08",
+    "time": "20:51",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0093",
+   "stratum": "general",
+   "input": {
+    "date": "2002-03-05",
+    "time": "02:48",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0097",
+   "stratum": "general",
+   "input": {
+    "date": "1970-04-25",
+    "time": "16:26",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0101",
+   "stratum": "general",
+   "input": {
+    "date": "2004-08-11",
+    "time": "00:27",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0105",
+   "stratum": "general",
+   "input": {
+    "date": "2010-12-31",
+    "time": "12:44",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0109",
+   "stratum": "general",
+   "input": {
+    "date": "2006-02-24",
+    "time": "11:19",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0113",
+   "stratum": "general",
+   "input": {
+    "date": "1975-12-08",
+    "time": "15:52",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0117",
+   "stratum": "general",
+   "input": {
+    "date": "1987-07-16",
+    "time": "11:38",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0121",
+   "stratum": "general",
+   "input": {
+    "date": "1986-11-05",
+    "time": "12:20",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0125",
+   "stratum": "general",
+   "input": {
+    "date": "1977-06-20",
+    "time": "04:59",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0129",
+   "stratum": "general",
+   "input": {
+    "date": "2011-02-09",
+    "time": "19:38",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0133",
+   "stratum": "general",
+   "input": {
+    "date": "1961-03-26",
+    "time": "01:08",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0137",
+   "stratum": "general",
+   "input": {
+    "date": "1967-03-18",
+    "time": "10:21",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0141",
+   "stratum": "general",
+   "input": {
+    "date": "1959-05-10",
+    "time": "10:02",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0145",
+   "stratum": "general",
+   "input": {
+    "date": "1933-01-05",
+    "time": "21:45",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0149",
+   "stratum": "general",
+   "input": {
+    "date": "1957-07-17",
+    "time": "21:25",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0153",
+   "stratum": "general",
+   "input": {
+    "date": "2016-04-11",
+    "time": "20:14",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0157",
+   "stratum": "general",
+   "input": {
+    "date": "1949-01-19",
+    "time": "17:10",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0161",
+   "stratum": "general",
+   "input": {
+    "date": "2022-08-19",
+    "time": "01:38",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0165",
+   "stratum": "general",
+   "input": {
+    "date": "1948-01-16",
+    "time": "19:35",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0169",
+   "stratum": "general",
+   "input": {
+    "date": "1992-03-05",
+    "time": "13:08",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0173",
+   "stratum": "general",
+   "input": {
+    "date": "1942-07-17",
+    "time": "13:32",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0177",
+   "stratum": "general",
+   "input": {
+    "date": "2016-06-21",
+    "time": "14:59",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0181",
+   "stratum": "general",
+   "input": {
+    "date": "1961-06-01",
+    "time": "22:45",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0185",
+   "stratum": "general",
+   "input": {
+    "date": "2019-01-19",
+    "time": "11:01",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0189",
+   "stratum": "general",
+   "input": {
+    "date": "2005-07-06",
+    "time": "19:35",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0193",
+   "stratum": "general",
+   "input": {
+    "date": "2022-04-20",
+    "time": "23:47",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0197",
+   "stratum": "general",
+   "input": {
+    "date": "2025-07-28",
+    "time": "11:27",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0201",
+   "stratum": "general",
+   "input": {
+    "date": "1953-04-02",
+    "time": "10:01",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0205",
+   "stratum": "general",
+   "input": {
+    "date": "1998-04-19",
+    "time": "15:51",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0209",
+   "stratum": "general",
+   "input": {
+    "date": "1991-01-11",
+    "time": "20:02",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0213",
+   "stratum": "general",
+   "input": {
+    "date": "2004-03-08",
+    "time": "10:08",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0217",
+   "stratum": "general",
+   "input": {
+    "date": "1947-04-14",
+    "time": "03:05",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0221",
+   "stratum": "general",
+   "input": {
+    "date": "1940-10-04",
+    "time": "19:03",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0225",
+   "stratum": "general",
+   "input": {
+    "date": "1988-02-15",
+    "time": "10:11",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0229",
+   "stratum": "general",
+   "input": {
+    "date": "1989-05-07",
+    "time": "12:58",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0233",
+   "stratum": "general",
+   "input": {
+    "date": "1961-11-25",
+    "time": "08:19",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0237",
+   "stratum": "general",
+   "input": {
+    "date": "1966-03-03",
+    "time": "17:05",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0241",
+   "stratum": "general",
+   "input": {
+    "date": "2004-04-12",
+    "time": "13:48",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0245",
+   "stratum": "general",
+   "input": {
+    "date": "2005-03-24",
+    "time": "00:22",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0249",
+   "stratum": "general",
+   "input": {
+    "date": "1981-05-08",
+    "time": "04:25",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0253",
+   "stratum": "general",
+   "input": {
+    "date": "2027-06-17",
+    "time": "22:54",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0257",
+   "stratum": "general",
+   "input": {
+    "date": "2009-11-09",
+    "time": "14:48",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0261",
+   "stratum": "general",
+   "input": {
+    "date": "1935-10-21",
+    "time": "21:09",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0265",
+   "stratum": "general",
+   "input": {
+    "date": "2001-10-02",
+    "time": "22:02",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0269",
+   "stratum": "general",
+   "input": {
+    "date": "1987-03-06",
+    "time": "15:16",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0273",
+   "stratum": "general",
+   "input": {
+    "date": "2029-10-12",
+    "time": "03:01",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0277",
+   "stratum": "general",
+   "input": {
+    "date": "1942-11-06",
+    "time": "06:16",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0281",
+   "stratum": "general",
+   "input": {
+    "date": "1933-12-14",
+    "time": "04:38",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0285",
+   "stratum": "general",
+   "input": {
+    "date": "2026-12-11",
+    "time": "13:55",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0289",
+   "stratum": "general",
+   "input": {
+    "date": "1968-08-19",
+    "time": "11:30",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0293",
+   "stratum": "general",
+   "input": {
+    "date": "1934-11-18",
+    "time": "21:06",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0297",
+   "stratum": "general",
+   "input": {
+    "date": "2027-12-15",
+    "time": "20:26",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0301",
+   "stratum": "general",
+   "input": {
+    "date": "1980-02-19",
+    "time": "10:12",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0305",
+   "stratum": "general",
+   "input": {
+    "date": "1960-09-22",
+    "time": "06:50",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0309",
+   "stratum": "general",
+   "input": {
+    "date": "1999-03-16",
+    "time": "11:18",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0313",
+   "stratum": "general",
+   "input": {
+    "date": "1995-04-05",
+    "time": "06:56",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0317",
+   "stratum": "general",
+   "input": {
+    "date": "1935-11-25",
+    "time": "07:04",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0321",
+   "stratum": "general",
+   "input": {
+    "date": "1999-11-12",
+    "time": "23:31",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0325",
+   "stratum": "general",
+   "input": {
+    "date": "1985-06-09",
+    "time": "13:07",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0329",
+   "stratum": "general",
+   "input": {
+    "date": "1977-07-24",
+    "time": "21:46",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0333",
+   "stratum": "general",
+   "input": {
+    "date": "1962-05-10",
+    "time": "23:20",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0337",
+   "stratum": "general",
+   "input": {
+    "date": "2021-09-22",
+    "time": "02:52",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0341",
+   "stratum": "general",
+   "input": {
+    "date": "1934-07-25",
+    "time": "16:34",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0345",
+   "stratum": "general",
+   "input": {
+    "date": "2013-12-14",
+    "time": "23:49",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0349",
+   "stratum": "general",
+   "input": {
+    "date": "2002-05-31",
+    "time": "11:03",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0353",
+   "stratum": "general",
+   "input": {
+    "date": "1943-11-19",
+    "time": "00:48",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0357",
+   "stratum": "general",
+   "input": {
+    "date": "2017-04-20",
+    "time": "22:54",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0361",
+   "stratum": "general",
+   "input": {
+    "date": "1952-09-21",
+    "time": "17:51",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0365",
+   "stratum": "general",
+   "input": {
+    "date": "1965-01-09",
+    "time": "03:22",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0369",
+   "stratum": "general",
+   "input": {
+    "date": "1958-02-15",
+    "time": "12:02",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0373",
+   "stratum": "general",
+   "input": {
+    "date": "1965-05-24",
+    "time": "22:13",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0377",
+   "stratum": "general",
+   "input": {
+    "date": "1975-04-17",
+    "time": "17:53",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0381",
+   "stratum": "general",
+   "input": {
+    "date": "2005-06-18",
+    "time": "03:09",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0385",
+   "stratum": "general",
+   "input": {
+    "date": "1984-12-20",
+    "time": "06:38",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0389",
+   "stratum": "general",
+   "input": {
+    "date": "2019-09-08",
+    "time": "19:05",
+    "gender": "male"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0393",
+   "stratum": "general",
+   "input": {
+    "date": "2015-03-03",
+    "time": "02:26",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "GEN-0397",
+   "stratum": "general",
+   "input": {
+    "date": "1956-05-09",
+    "time": "09:42",
+    "gender": "female"
+   },
+   "meta": {}
+  },
+  {
+   "id": "LEAP-0001",
+   "stratum": "leap",
+   "input": {
+    "date": "1963-05-23",
+    "time": "05:10",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1963,
+     "month": 4,
+     "day": 1,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0005",
+   "stratum": "leap",
+   "input": {
+    "date": "1960-07-28",
+    "time": "15:49",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1960,
+     "month": 6,
+     "day": 5,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0009",
+   "stratum": "leap",
+   "input": {
+    "date": "1976-10-02",
+    "time": "11:38",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1976,
+     "month": 8,
+     "day": 9,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0013",
+   "stratum": "leap",
+   "input": {
+    "date": "1911-08-07",
+    "time": "02:30",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1911,
+     "month": 6,
+     "day": 13,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0017",
+   "stratum": "leap",
+   "input": {
+    "date": "2071-10-10",
+    "time": "16:38",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2071,
+     "month": 8,
+     "day": 17,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0021",
+   "stratum": "leap",
+   "input": {
+    "date": "2020-06-12",
+    "time": "15:44",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2020,
+     "month": 4,
+     "day": 21,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0025",
+   "stratum": "leap",
+   "input": {
+    "date": "1922-07-19",
+    "time": "02:14",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1922,
+     "month": 5,
+     "day": 25,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0029",
+   "stratum": "leap",
+   "input": {
+    "date": "2047-07-21",
+    "time": "10:11",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2047,
+     "month": 5,
+     "day": 29,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0033",
+   "stratum": "leap",
+   "input": {
+    "date": "1966-04-23",
+    "time": "05:14",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1966,
+     "month": 3,
+     "day": 3,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0037",
+   "stratum": "leap",
+   "input": {
+    "date": "1968-08-30",
+    "time": "02:38",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1968,
+     "month": 7,
+     "day": 7,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0041",
+   "stratum": "leap",
+   "input": {
+    "date": "2066-07-03",
+    "time": "08:56",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2066,
+     "month": 5,
+     "day": 11,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0045",
+   "stratum": "leap",
+   "input": {
+    "date": "1987-08-09",
+    "time": "01:17",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1987,
+     "month": 6,
+     "day": 15,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0049",
+   "stratum": "leap",
+   "input": {
+    "date": "2061-05-08",
+    "time": "17:56",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2061,
+     "month": 3,
+     "day": 19,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0053",
+   "stratum": "leap",
+   "input": {
+    "date": "1949-09-15",
+    "time": "08:25",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1949,
+     "month": 7,
+     "day": 23,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0057",
+   "stratum": "leap",
+   "input": {
+    "date": "2058-06-17",
+    "time": "10:05",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2058,
+     "month": 4,
+     "day": 27,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0061",
+   "stratum": "leap",
+   "input": {
+    "date": "2074-07-24",
+    "time": "12:45",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2074,
+     "month": 6,
+     "day": 1,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0065",
+   "stratum": "leap",
+   "input": {
+    "date": "2012-05-25",
+    "time": "13:13",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2012,
+     "month": 4,
+     "day": 5,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0069",
+   "stratum": "leap",
+   "input": {
+    "date": "2077-05-30",
+    "time": "02:05",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2077,
+     "month": 4,
+     "day": 9,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0073",
+   "stratum": "leap",
+   "input": {
+    "date": "2052-10-05",
+    "time": "18:12",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2052,
+     "month": 8,
+     "day": 13,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0077",
+   "stratum": "leap",
+   "input": {
+    "date": "2031-05-08",
+    "time": "18:06",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2031,
+     "month": 3,
+     "day": 17,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0081",
+   "stratum": "leap",
+   "input": {
+    "date": "2093-08-12",
+    "time": "02:41",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2093,
+     "month": 6,
+     "day": 21,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0085",
+   "stratum": "leap",
+   "input": {
+    "date": "2055-08-17",
+    "time": "17:39",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2055,
+     "month": 6,
+     "day": 25,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0089",
+   "stratum": "leap",
+   "input": {
+    "date": "2080-05-18",
+    "time": "19:38",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2080,
+     "month": 3,
+     "day": 29,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0093",
+   "stratum": "leap",
+   "input": {
+    "date": "2047-06-25",
+    "time": "04:48",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2047,
+     "month": 5,
+     "day": 3,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0097",
+   "stratum": "leap",
+   "input": {
+    "date": "1909-03-28",
+    "time": "01:12",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1909,
+     "month": 2,
+     "day": 7,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0101",
+   "stratum": "leap",
+   "input": {
+    "date": "2009-07-03",
+    "time": "03:56",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2009,
+     "month": 5,
+     "day": 11,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0105",
+   "stratum": "leap",
+   "input": {
+    "date": "2036-08-06",
+    "time": "05:58",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2036,
+     "month": 6,
+     "day": 15,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0109",
+   "stratum": "leap",
+   "input": {
+    "date": "1974-06-09",
+    "time": "21:53",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1974,
+     "month": 4,
+     "day": 19,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0113",
+   "stratum": "leap",
+   "input": {
+    "date": "1990-07-15",
+    "time": "09:19",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1990,
+     "month": 5,
+     "day": 23,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0117",
+   "stratum": "leap",
+   "input": {
+    "date": "1944-06-17",
+    "time": "13:21",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1944,
+     "month": 4,
+     "day": 27,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0121",
+   "stratum": "leap",
+   "input": {
+    "date": "2058-05-22",
+    "time": "22:14",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2058,
+     "month": 4,
+     "day": 1,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0125",
+   "stratum": "leap",
+   "input": {
+    "date": "2023-03-26",
+    "time": "17:28",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2023,
+     "month": 2,
+     "day": 5,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0129",
+   "stratum": "leap",
+   "input": {
+    "date": "1917-03-31",
+    "time": "17:12",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1917,
+     "month": 2,
+     "day": 9,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0133",
+   "stratum": "leap",
+   "input": {
+    "date": "2096-06-03",
+    "time": "15:39",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2096,
+     "month": 4,
+     "day": 13,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0137",
+   "stratum": "leap",
+   "input": {
+    "date": "2014-11-09",
+    "time": "22:48",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2014,
+     "month": 9,
+     "day": 17,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0141",
+   "stratum": "leap",
+   "input": {
+    "date": "1995-10-15",
+    "time": "21:16",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1995,
+     "month": 8,
+     "day": 21,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0145",
+   "stratum": "leap",
+   "input": {
+    "date": "1984-12-17",
+    "time": "20:16",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1984,
+     "month": 10,
+     "day": 25,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0149",
+   "stratum": "leap",
+   "input": {
+    "date": "2017-08-20",
+    "time": "22:11",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2017,
+     "month": 6,
+     "day": 29,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0153",
+   "stratum": "leap",
+   "input": {
+    "date": "2088-05-23",
+    "time": "07:06",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2088,
+     "month": 4,
+     "day": 3,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0157",
+   "stratum": "leap",
+   "input": {
+    "date": "1914-06-29",
+    "time": "20:08",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1914,
+     "month": 5,
+     "day": 7,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0161",
+   "stratum": "leap",
+   "input": {
+    "date": "1952-07-02",
+    "time": "21:21",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1952,
+     "month": 5,
+     "day": 11,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0165",
+   "stratum": "leap",
+   "input": {
+    "date": "2063-09-07",
+    "time": "02:08",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2063,
+     "month": 7,
+     "day": 15,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0169",
+   "stratum": "leap",
+   "input": {
+    "date": "2042-04-09",
+    "time": "18:44",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2042,
+     "month": 2,
+     "day": 19,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0173",
+   "stratum": "leap",
+   "input": {
+    "date": "1930-08-17",
+    "time": "21:42",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1930,
+     "month": 6,
+     "day": 23,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0177",
+   "stratum": "leap",
+   "input": {
+    "date": "1903-07-21",
+    "time": "19:04",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1903,
+     "month": 5,
+     "day": 27,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0181",
+   "stratum": "leap",
+   "input": {
+    "date": "1990-06-23",
+    "time": "18:31",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1990,
+     "month": 5,
+     "day": 1,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0185",
+   "stratum": "leap",
+   "input": {
+    "date": "1944-05-26",
+    "time": "03:20",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1944,
+     "month": 4,
+     "day": 5,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0189",
+   "stratum": "leap",
+   "input": {
+    "date": "2006-09-01",
+    "time": "03:22",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2006,
+     "month": 7,
+     "day": 9,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0193",
+   "stratum": "leap",
+   "input": {
+    "date": "1906-06-04",
+    "time": "03:41",
+    "gender": "female"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 1906,
+     "month": 4,
+     "day": 13,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "LEAP-0197",
+   "stratum": "leap",
+   "input": {
+    "date": "2004-04-06",
+    "time": "14:33",
+    "gender": "male"
+   },
+   "meta": {
+    "lunarTarget": {
+     "year": 2004,
+     "month": 2,
+     "day": 17,
+     "leap": true
+    }
+   }
+  },
+  {
+   "id": "ZI-0001",
+   "stratum": "zi",
+   "input": {
+    "date": "1968-05-15",
+    "time": "23:40",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0005",
+   "stratum": "zi",
+   "input": {
+    "date": "2027-03-17",
+    "time": "23:16",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0009",
+   "stratum": "zi",
+   "input": {
+    "date": "1971-09-13",
+    "time": "23:22",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0013",
+   "stratum": "zi",
+   "input": {
+    "date": "2003-10-14",
+    "time": "23:37",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0017",
+   "stratum": "zi",
+   "input": {
+    "date": "1959-06-20",
+    "time": "23:34",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0021",
+   "stratum": "zi",
+   "input": {
+    "date": "1962-01-25",
+    "time": "23:03",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0025",
+   "stratum": "zi",
+   "input": {
+    "date": "1939-08-27",
+    "time": "23:33",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0029",
+   "stratum": "zi",
+   "input": {
+    "date": "1966-08-13",
+    "time": "23:52",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0033",
+   "stratum": "zi",
+   "input": {
+    "date": "1949-12-12",
+    "time": "23:45",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0037",
+   "stratum": "zi",
+   "input": {
+    "date": "1988-06-27",
+    "time": "23:49",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0041",
+   "stratum": "zi",
+   "input": {
+    "date": "1964-06-01",
+    "time": "23:20",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0045",
+   "stratum": "zi",
+   "input": {
+    "date": "2003-05-03",
+    "time": "23:41",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0049",
+   "stratum": "zi",
+   "input": {
+    "date": "1951-09-12",
+    "time": "23:54",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0053",
+   "stratum": "zi",
+   "input": {
+    "date": "1948-07-23",
+    "time": "23:13",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0057",
+   "stratum": "zi",
+   "input": {
+    "date": "1936-01-31",
+    "time": "23:20",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0061",
+   "stratum": "zi",
+   "input": {
+    "date": "1946-07-20",
+    "time": "23:38",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0065",
+   "stratum": "zi",
+   "input": {
+    "date": "2008-01-26",
+    "time": "23:06",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0069",
+   "stratum": "zi",
+   "input": {
+    "date": "2024-11-02",
+    "time": "23:21",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0073",
+   "stratum": "zi",
+   "input": {
+    "date": "1943-05-24",
+    "time": "23:27",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0077",
+   "stratum": "zi",
+   "input": {
+    "date": "2017-03-12",
+    "time": "23:38",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0081",
+   "stratum": "zi",
+   "input": {
+    "date": "1989-06-27",
+    "time": "23:01",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0085",
+   "stratum": "zi",
+   "input": {
+    "date": "1957-01-25",
+    "time": "23:33",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0089",
+   "stratum": "zi",
+   "input": {
+    "date": "1959-11-13",
+    "time": "23:07",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0093",
+   "stratum": "zi",
+   "input": {
+    "date": "1975-12-07",
+    "time": "23:23",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0097",
+   "stratum": "zi",
+   "input": {
+    "date": "1951-03-20",
+    "time": "23:36",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0101",
+   "stratum": "zi",
+   "input": {
+    "date": "2015-12-21",
+    "time": "23:30",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0105",
+   "stratum": "zi",
+   "input": {
+    "date": "1990-04-20",
+    "time": "23:47",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0109",
+   "stratum": "zi",
+   "input": {
+    "date": "1940-09-07",
+    "time": "23:51",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0113",
+   "stratum": "zi",
+   "input": {
+    "date": "1983-02-16",
+    "time": "23:06",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0117",
+   "stratum": "zi",
+   "input": {
+    "date": "2026-05-21",
+    "time": "23:29",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0121",
+   "stratum": "zi",
+   "input": {
+    "date": "1948-01-16",
+    "time": "23:33",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0125",
+   "stratum": "zi",
+   "input": {
+    "date": "1969-02-09",
+    "time": "23:24",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0129",
+   "stratum": "zi",
+   "input": {
+    "date": "2013-09-01",
+    "time": "23:57",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0133",
+   "stratum": "zi",
+   "input": {
+    "date": "2029-03-01",
+    "time": "23:44",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0137",
+   "stratum": "zi",
+   "input": {
+    "date": "1949-08-13",
+    "time": "23:08",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0141",
+   "stratum": "zi",
+   "input": {
+    "date": "1971-03-03",
+    "time": "23:23",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0145",
+   "stratum": "zi",
+   "input": {
+    "date": "2024-08-03",
+    "time": "23:51",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0149",
+   "stratum": "zi",
+   "input": {
+    "date": "1987-01-04",
+    "time": "23:39",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0153",
+   "stratum": "zi",
+   "input": {
+    "date": "1981-08-15",
+    "time": "23:02",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0157",
+   "stratum": "zi",
+   "input": {
+    "date": "1968-01-24",
+    "time": "23:19",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0161",
+   "stratum": "zi",
+   "input": {
+    "date": "1989-12-30",
+    "time": "23:40",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0165",
+   "stratum": "zi",
+   "input": {
+    "date": "2007-06-04",
+    "time": "23:38",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0169",
+   "stratum": "zi",
+   "input": {
+    "date": "1989-01-06",
+    "time": "23:15",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0173",
+   "stratum": "zi",
+   "input": {
+    "date": "2028-02-23",
+    "time": "23:17",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0177",
+   "stratum": "zi",
+   "input": {
+    "date": "1932-11-08",
+    "time": "23:33",
+    "gender": "female"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0181",
+   "stratum": "zi",
+   "input": {
+    "date": "1938-07-08",
+    "time": "23:07",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0185",
+   "stratum": "zi",
+   "input": {
+    "date": "2011-10-14",
+    "time": "23:29",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0189",
+   "stratum": "zi",
+   "input": {
+    "date": "1932-05-18",
+    "time": "23:43",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0193",
+   "stratum": "zi",
+   "input": {
+    "date": "1972-09-20",
+    "time": "23:03",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "ZI-0197",
+   "stratum": "zi",
+   "input": {
+    "date": "1970-11-01",
+    "time": "23:36",
+    "gender": "male"
+   },
+   "meta": {
+    "zi": "late"
+   }
+  },
+  {
+   "id": "BND-0001",
+   "stratum": "boundary",
+   "input": {
+    "date": "2071-01-30",
+    "time": "07:37",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0005",
+   "stratum": "boundary",
+   "input": {
+    "date": "2090-01-29",
+    "time": "14:48",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0009",
+   "stratum": "boundary",
+   "input": {
+    "date": "2034-02-18",
+    "time": "05:55",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0013",
+   "stratum": "boundary",
+   "input": {
+    "date": "1935-02-03",
+    "time": "21:06",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0017",
+   "stratum": "boundary",
+   "input": {
+    "date": "1967-02-08",
+    "time": "20:06",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0021",
+   "stratum": "boundary",
+   "input": {
+    "date": "2085-01-25",
+    "time": "16:11",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0025",
+   "stratum": "boundary",
+   "input": {
+    "date": "1905-02-03",
+    "time": "00:30",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0029",
+   "stratum": "boundary",
+   "input": {
+    "date": "1973-02-02",
+    "time": "06:20",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0033",
+   "stratum": "boundary",
+   "input": {
+    "date": "1942-02-14",
+    "time": "16:58",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0037",
+   "stratum": "boundary",
+   "input": {
+    "date": "1963-01-24",
+    "time": "00:58",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "除夕"
+   }
+  },
+  {
+   "id": "BND-0041",
+   "stratum": "boundary",
+   "input": {
+    "date": "2063-01-29",
+    "time": "16:39",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0045",
+   "stratum": "boundary",
+   "input": {
+    "date": "1965-02-02",
+    "time": "03:30",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0049",
+   "stratum": "boundary",
+   "input": {
+    "date": "2075-02-15",
+    "time": "03:08",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0053",
+   "stratum": "boundary",
+   "input": {
+    "date": "1996-02-19",
+    "time": "15:10",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0057",
+   "stratum": "boundary",
+   "input": {
+    "date": "1998-01-28",
+    "time": "12:51",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0061",
+   "stratum": "boundary",
+   "input": {
+    "date": "1968-01-30",
+    "time": "10:13",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0065",
+   "stratum": "boundary",
+   "input": {
+    "date": "1923-02-16",
+    "time": "17:45",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0069",
+   "stratum": "boundary",
+   "input": {
+    "date": "2013-02-10",
+    "time": "08:26",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0073",
+   "stratum": "boundary",
+   "input": {
+    "date": "1961-02-15",
+    "time": "11:54",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0077",
+   "stratum": "boundary",
+   "input": {
+    "date": "2012-01-23",
+    "time": "19:25",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "正月初一"
+   }
+  },
+  {
+   "id": "BND-0081",
+   "stratum": "boundary",
+   "input": {
+    "date": "1991-08-10",
+    "time": "11:49",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0085",
+   "stratum": "boundary",
+   "input": {
+    "date": "1991-07-12",
+    "time": "18:19",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0089",
+   "stratum": "boundary",
+   "input": {
+    "date": "1946-06-29",
+    "time": "18:55",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0093",
+   "stratum": "boundary",
+   "input": {
+    "date": "1929-01-11",
+    "time": "17:26",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0097",
+   "stratum": "boundary",
+   "input": {
+    "date": "2088-04-21",
+    "time": "18:42",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0101",
+   "stratum": "boundary",
+   "input": {
+    "date": "1908-09-25",
+    "time": "03:53",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0105",
+   "stratum": "boundary",
+   "input": {
+    "date": "2019-01-06",
+    "time": "01:18",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0109",
+   "stratum": "boundary",
+   "input": {
+    "date": "1990-07-22",
+    "time": "12:59",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0113",
+   "stratum": "boundary",
+   "input": {
+    "date": "2065-05-05",
+    "time": "20:21",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0117",
+   "stratum": "boundary",
+   "input": {
+    "date": "2021-03-13",
+    "time": "08:19",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0121",
+   "stratum": "boundary",
+   "input": {
+    "date": "1986-07-07",
+    "time": "06:21",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0125",
+   "stratum": "boundary",
+   "input": {
+    "date": "2085-05-23",
+    "time": "11:30",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0129",
+   "stratum": "boundary",
+   "input": {
+    "date": "1917-04-21",
+    "time": "10:21",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0133",
+   "stratum": "boundary",
+   "input": {
+    "date": "1958-11-11",
+    "time": "21:09",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0137",
+   "stratum": "boundary",
+   "input": {
+    "date": "1956-09-05",
+    "time": "16:43",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月初一"
+   }
+  },
+  {
+   "id": "BND-0141",
+   "stratum": "boundary",
+   "input": {
+    "date": "1911-04-28",
+    "time": "21:34",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0145",
+   "stratum": "boundary",
+   "input": {
+    "date": "1992-07-29",
+    "time": "18:44",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0149",
+   "stratum": "boundary",
+   "input": {
+    "date": "1950-01-17",
+    "time": "10:43",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0153",
+   "stratum": "boundary",
+   "input": {
+    "date": "2083-12-08",
+    "time": "18:31",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0157",
+   "stratum": "boundary",
+   "input": {
+    "date": "1948-07-06",
+    "time": "05:45",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0161",
+   "stratum": "boundary",
+   "input": {
+    "date": "1906-02-22",
+    "time": "08:41",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0165",
+   "stratum": "boundary",
+   "input": {
+    "date": "2080-08-14",
+    "time": "17:01",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0169",
+   "stratum": "boundary",
+   "input": {
+    "date": "2016-05-06",
+    "time": "05:34",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0173",
+   "stratum": "boundary",
+   "input": {
+    "date": "1924-06-01",
+    "time": "08:53",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0177",
+   "stratum": "boundary",
+   "input": {
+    "date": "2097-06-09",
+    "time": "03:41",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0181",
+   "stratum": "boundary",
+   "input": {
+    "date": "2039-04-22",
+    "time": "03:18",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0185",
+   "stratum": "boundary",
+   "input": {
+    "date": "2082-05-27",
+    "time": "13:19",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0189",
+   "stratum": "boundary",
+   "input": {
+    "date": "2049-03-03",
+    "time": "02:39",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0193",
+   "stratum": "boundary",
+   "input": {
+    "date": "1984-07-27",
+    "time": "22:34",
+    "gender": "female"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "BND-0197",
+   "stratum": "boundary",
+   "input": {
+    "date": "2010-01-14",
+    "time": "18:50",
+    "gender": "male"
+   },
+   "meta": {
+    "kind": "月底"
+   }
+  },
+  {
+   "id": "FAR-0001",
+   "stratum": "far",
+   "input": {
+    "date": "1917-08-19",
+    "time": "20:26",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0005",
+   "stratum": "far",
+   "input": {
+    "date": "1918-01-07",
+    "time": "02:14",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0009",
+   "stratum": "far",
+   "input": {
+    "date": "1922-09-10",
+    "time": "19:33",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0013",
+   "stratum": "far",
+   "input": {
+    "date": "1907-12-27",
+    "time": "23:29",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0017",
+   "stratum": "far",
+   "input": {
+    "date": "1923-01-29",
+    "time": "11:12",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0021",
+   "stratum": "far",
+   "input": {
+    "date": "1903-02-27",
+    "time": "19:02",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0025",
+   "stratum": "far",
+   "input": {
+    "date": "1925-02-27",
+    "time": "00:53",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0029",
+   "stratum": "far",
+   "input": {
+    "date": "1908-08-27",
+    "time": "17:02",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0033",
+   "stratum": "far",
+   "input": {
+    "date": "1912-04-02",
+    "time": "19:35",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0037",
+   "stratum": "far",
+   "input": {
+    "date": "1908-07-24",
+    "time": "20:13",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0041",
+   "stratum": "far",
+   "input": {
+    "date": "1909-09-01",
+    "time": "07:03",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0045",
+   "stratum": "far",
+   "input": {
+    "date": "1909-10-30",
+    "time": "03:42",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0049",
+   "stratum": "far",
+   "input": {
+    "date": "1929-03-08",
+    "time": "16:50",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0053",
+   "stratum": "far",
+   "input": {
+    "date": "1905-06-20",
+    "time": "06:41",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0057",
+   "stratum": "far",
+   "input": {
+    "date": "1923-10-16",
+    "time": "01:16",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0061",
+   "stratum": "far",
+   "input": {
+    "date": "1927-05-03",
+    "time": "17:16",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0065",
+   "stratum": "far",
+   "input": {
+    "date": "1906-04-28",
+    "time": "02:42",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0069",
+   "stratum": "far",
+   "input": {
+    "date": "1921-09-08",
+    "time": "21:07",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0073",
+   "stratum": "far",
+   "input": {
+    "date": "1905-05-13",
+    "time": "09:14",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0077",
+   "stratum": "far",
+   "input": {
+    "date": "1920-04-30",
+    "time": "18:06",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0081",
+   "stratum": "far",
+   "input": {
+    "date": "1928-09-07",
+    "time": "20:17",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0085",
+   "stratum": "far",
+   "input": {
+    "date": "1908-12-27",
+    "time": "02:47",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0089",
+   "stratum": "far",
+   "input": {
+    "date": "1912-04-01",
+    "time": "23:10",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0093",
+   "stratum": "far",
+   "input": {
+    "date": "1919-03-04",
+    "time": "21:36",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0097",
+   "stratum": "far",
+   "input": {
+    "date": "1924-05-16",
+    "time": "22:15",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "1901-1929"
+   }
+  },
+  {
+   "id": "FAR-0101",
+   "stratum": "far",
+   "input": {
+    "date": "2095-07-01",
+    "time": "05:42",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0105",
+   "stratum": "far",
+   "input": {
+    "date": "2085-10-11",
+    "time": "04:31",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0109",
+   "stratum": "far",
+   "input": {
+    "date": "2094-05-18",
+    "time": "12:14",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0113",
+   "stratum": "far",
+   "input": {
+    "date": "2096-07-20",
+    "time": "15:30",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0117",
+   "stratum": "far",
+   "input": {
+    "date": "2073-06-30",
+    "time": "23:04",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0121",
+   "stratum": "far",
+   "input": {
+    "date": "2075-06-26",
+    "time": "09:56",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0125",
+   "stratum": "far",
+   "input": {
+    "date": "2081-05-17",
+    "time": "10:37",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0129",
+   "stratum": "far",
+   "input": {
+    "date": "2092-02-15",
+    "time": "01:55",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0133",
+   "stratum": "far",
+   "input": {
+    "date": "2081-01-04",
+    "time": "03:17",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0137",
+   "stratum": "far",
+   "input": {
+    "date": "2074-02-06",
+    "time": "21:50",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0141",
+   "stratum": "far",
+   "input": {
+    "date": "2096-01-10",
+    "time": "15:39",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0145",
+   "stratum": "far",
+   "input": {
+    "date": "2097-07-25",
+    "time": "23:47",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0149",
+   "stratum": "far",
+   "input": {
+    "date": "2079-11-03",
+    "time": "09:45",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0153",
+   "stratum": "far",
+   "input": {
+    "date": "2097-10-28",
+    "time": "16:40",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0157",
+   "stratum": "far",
+   "input": {
+    "date": "2078-12-26",
+    "time": "23:21",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0161",
+   "stratum": "far",
+   "input": {
+    "date": "2083-05-17",
+    "time": "07:12",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0165",
+   "stratum": "far",
+   "input": {
+    "date": "2087-01-25",
+    "time": "00:49",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0169",
+   "stratum": "far",
+   "input": {
+    "date": "2080-05-24",
+    "time": "01:20",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0173",
+   "stratum": "far",
+   "input": {
+    "date": "2090-12-27",
+    "time": "23:19",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0177",
+   "stratum": "far",
+   "input": {
+    "date": "2076-04-20",
+    "time": "05:10",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0181",
+   "stratum": "far",
+   "input": {
+    "date": "2097-09-23",
+    "time": "05:31",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0185",
+   "stratum": "far",
+   "input": {
+    "date": "2084-04-18",
+    "time": "17:16",
+    "gender": "female"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0189",
+   "stratum": "far",
+   "input": {
+    "date": "2091-05-28",
+    "time": "20:39",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0193",
+   "stratum": "far",
+   "input": {
+    "date": "2096-12-06",
+    "time": "17:12",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  },
+  {
+   "id": "FAR-0197",
+   "stratum": "far",
+   "input": {
+    "date": "2099-10-27",
+    "time": "10:20",
+    "gender": "male"
+   },
+   "meta": {
+    "range": "2071-2100"
+   }
+  }
+ ]
+}
